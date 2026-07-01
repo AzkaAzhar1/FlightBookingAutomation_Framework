@@ -1,0 +1,2 @@
+2026-07-02 01:52:32.404 [main] ERROR com.utils.WaitUtils - Element was not clickable within timeout: By.xpath: //span[contains(@class,'checkbox-icon')]
+2026-07-02 01:53:50.895 [main] ERROR com.utils.WaitUtils - Element was not clickable within timeout: By.xpath: //span[contains(@class,'checkbox-icon')]

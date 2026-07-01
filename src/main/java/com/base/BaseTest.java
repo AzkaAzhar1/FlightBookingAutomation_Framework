@@ -20,6 +20,7 @@ public class BaseTest {
     
     protected static final String BASE_URL = ConfigReader.getProperty("base.url");
     protected static final String BROWSER = ConfigReader.getProperty("browser");
+    protected static final String Signup_URL = ConfigReader.getProperty("signup.url");
     protected static final int EXPLICIT_WAIT = Integer.parseInt(
         ConfigReader.getProperty("explicit.wait.timeout")
     );
@@ -42,7 +43,7 @@ public class BaseTest {
     public void setUp() {
         logger.info("========== Test Method Started ==========");
         driver = DriverManager.initializeDriver(BROWSER);
-        driver.get(BASE_URL);
+        driver.get(Signup_URL);
         logger.info("Navigated to: " + BASE_URL);
     }
  

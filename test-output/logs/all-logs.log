@@ -1,0 +1,73 @@
+2026-07-02 01:52:12.244 [main] INFO  com.utils.ConfigReader - Configuration properties loaded successfully from: src/main/resources/config.properties
+2026-07-02 01:52:12.344 [main] INFO  com.base.BaseTest - ========== Test Suite Started ==========
+2026-07-02 01:52:12.390 [main] INFO  com.base.BaseTest - ========== Test Method Started ==========
+2026-07-02 01:52:12.406 [main] INFO  com.driver.DriverManager - Initializing WebDriver for browser: chrome
+2026-07-02 01:52:19.503 [main] INFO  com.driver.DriverManager - WebDriver initialized successfully
+2026-07-02 01:52:21.245 [main] INFO  com.base.BaseTest - Navigated to: https://phptravels.net/
+2026-07-02 01:52:21.256 [main] INFO  com.base.BaseTest - ===== Valid Login Test Started =====
+2026-07-02 01:52:21.308 [main] INFO  com.base.BasePage - Entering firstname:John
+2026-07-02 01:52:21.308 [main] INFO  com.base.BasePage - Typing text into element: By.id: first_name
+2026-07-02 01:52:21.310 [main] INFO  com.utils.WaitUtils - Waiting for element to become visible: By.id: first_name
+2026-07-02 01:52:21.601 [main] INFO  com.base.BasePage - Entering lastname:Doe
+2026-07-02 01:52:21.603 [main] INFO  com.base.BasePage - Typing text into element: By.id: last_name
+2026-07-02 01:52:21.603 [main] INFO  com.utils.WaitUtils - Waiting for element to become visible: By.id: last_name
+2026-07-02 01:52:21.731 [main] INFO  com.base.BasePage - Entering email:john@gmail.com
+2026-07-02 01:52:21.731 [main] INFO  com.base.BasePage - Typing text into element: By.id: email
+2026-07-02 01:52:21.731 [main] INFO  com.utils.WaitUtils - Waiting for element to become visible: By.id: email
+2026-07-02 01:52:21.869 [main] INFO  com.base.BasePage - Entering password
+2026-07-02 01:52:21.869 [main] INFO  com.base.BasePage - Typing text into element: By.id: password
+2026-07-02 01:52:21.869 [main] INFO  com.utils.WaitUtils - Waiting for element to become visible: By.id: password
+2026-07-02 01:52:22.157 [main] INFO  com.base.BasePage - Entering confirmed password
+2026-07-02 01:52:22.157 [main] INFO  com.base.BasePage - Typing text into element: By.id: confirm_password
+2026-07-02 01:52:22.157 [main] INFO  com.utils.WaitUtils - Waiting for element to become visible: By.id: confirm_password
+2026-07-02 01:52:22.370 [main] INFO  com.base.BasePage - checking the capta box
+2026-07-02 01:52:22.370 [main] INFO  com.base.BasePage - Clicking on element: By.xpath: //span[contains(@class,'checkbox-icon')]
+2026-07-02 01:52:22.370 [main] INFO  com.utils.WaitUtils - Waiting for element to become clickable: By.xpath: //span[contains(@class,'checkbox-icon')]
+2026-07-02 01:52:32.404 [main] ERROR com.utils.WaitUtils - Element was not clickable within timeout: By.xpath: //span[contains(@class,'checkbox-icon')]
+2026-07-02 01:52:32.412 [main] INFO  com.base.BaseTest - ========== Test Method Ended ==========
+2026-07-02 01:52:32.412 [main] INFO  com.driver.DriverManager - Closing WebDriver
+2026-07-02 01:52:32.775 [main] INFO  com.base.BaseTest - ========== Test Suite Ended ==========
+2026-07-02 01:53:35.131 [main] INFO  com.utils.ConfigReader - Configuration properties loaded successfully from: src/main/resources/config.properties
+2026-07-02 01:53:35.292 [main] INFO  com.base.BaseTest - ========== Test Suite Started ==========
+2026-07-02 01:53:35.337 [main] INFO  com.base.BaseTest - ========== Test Method Started ==========
+2026-07-02 01:53:35.338 [main] INFO  com.driver.DriverManager - Initializing WebDriver for browser: chrome
+2026-07-02 01:53:37.153 [main] INFO  com.driver.DriverManager - WebDriver initialized successfully
+2026-07-02 01:53:39.525 [main] INFO  com.base.BaseTest - Navigated to: https://phptravels.net/
+2026-07-02 01:53:39.533 [main] INFO  com.base.BaseTest - ===== Valid Login Test Started =====
+2026-07-02 01:53:39.533 [main] INFO  com.base.BasePage - Entering firstname:John
+2026-07-02 01:53:39.533 [main] INFO  com.base.BasePage - Typing text into element: By.id: first_name
+2026-07-02 01:53:39.547 [main] INFO  com.utils.WaitUtils - Waiting for element to become visible: By.id: first_name
+2026-07-02 01:53:39.840 [main] INFO  com.base.BasePage - Entering lastname:Doe
+2026-07-02 01:53:39.842 [main] INFO  com.base.BasePage - Typing text into element: By.id: last_name
+2026-07-02 01:53:39.842 [main] INFO  com.utils.WaitUtils - Waiting for element to become visible: By.id: last_name
+2026-07-02 01:53:39.985 [main] INFO  com.base.BasePage - Entering email:john@gmail.com
+2026-07-02 01:53:39.985 [main] INFO  com.base.BasePage - Typing text into element: By.id: email
+2026-07-02 01:53:39.986 [main] INFO  com.utils.WaitUtils - Waiting for element to become visible: By.id: email
+2026-07-02 01:53:40.199 [main] INFO  com.base.BasePage - Entering password
+2026-07-02 01:53:40.199 [main] INFO  com.base.BasePage - Typing text into element: By.id: password
+2026-07-02 01:53:40.200 [main] INFO  com.utils.WaitUtils - Waiting for element to become visible: By.id: password
+2026-07-02 01:53:40.494 [main] INFO  com.base.BasePage - Entering confirmed password
+2026-07-02 01:53:40.494 [main] INFO  com.base.BasePage - Typing text into element: By.id: confirm_password
+2026-07-02 01:53:40.494 [main] INFO  com.utils.WaitUtils - Waiting for element to become visible: By.id: confirm_password
+2026-07-02 01:53:40.718 [main] INFO  com.base.BasePage - checking the capta box
+2026-07-02 01:53:40.718 [main] INFO  com.base.BasePage - Clicking on element: By.xpath: //span[contains(@class,'checkbox-icon')]
+2026-07-02 01:53:40.718 [main] INFO  com.utils.WaitUtils - Waiting for element to become clickable: By.xpath: //span[contains(@class,'checkbox-icon')]
+2026-07-02 01:53:50.895 [main] ERROR com.utils.WaitUtils - Element was not clickable within timeout: By.xpath: //span[contains(@class,'checkbox-icon')]
+2026-07-02 01:53:50.896 [main] INFO  com.base.BaseTest - ========== Test Method Ended ==========
+2026-07-02 01:53:50.896 [main] INFO  com.driver.DriverManager - Closing WebDriver
+2026-07-02 01:53:51.205 [main] INFO  com.base.BaseTest - ========== Test Method Started ==========
+2026-07-02 01:53:51.206 [main] INFO  com.driver.DriverManager - Initializing WebDriver for browser: chrome
+2026-07-02 01:53:51.940 [main] INFO  com.driver.DriverManager - WebDriver initialized successfully
+2026-07-02 01:53:53.517 [main] INFO  com.base.BaseTest - Navigated to: https://phptravels.net/
+2026-07-02 01:53:53.529 [main] INFO  com.base.BaseTest - ===== Valid Login Test Started =====
+2026-07-02 01:53:53.529 [main] INFO  com.base.BasePage - Entering email: testuser@example.com
+2026-07-02 01:53:53.529 [main] INFO  com.base.BasePage - Typing text into element: By.id: email
+2026-07-02 01:53:53.529 [main] INFO  com.utils.WaitUtils - Waiting for element to become visible: By.id: email
+2026-07-02 01:53:53.843 [main] INFO  com.base.BasePage - entering password
+2026-07-02 01:53:53.843 [main] INFO  com.base.BasePage - Typing text into element: By.id: password
+2026-07-02 01:53:53.843 [main] INFO  com.utils.WaitUtils - Waiting for element to become visible: By.id: password
+2026-07-02 01:53:54.337 [main] INFO  com.base.BasePage - Clicking on element: By.xpath: //button[normalize-space()='Login']
+2026-07-02 01:53:54.337 [main] INFO  com.utils.WaitUtils - Waiting for element to become clickable: By.xpath: //button[normalize-space()='Login']
+2026-07-02 01:53:58.999 [main] INFO  com.base.BaseTest - ========== Test Method Ended ==========
+2026-07-02 01:53:58.999 [main] INFO  com.driver.DriverManager - Closing WebDriver
+2026-07-02 01:53:59.194 [main] INFO  com.base.BaseTest - ========== Test Suite Ended ==========
